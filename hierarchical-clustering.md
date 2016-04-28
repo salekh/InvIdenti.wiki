@@ -1,0 +1,8 @@
+Agglomerative hierarchical clustering is a classical clustering technique. It merges successively the clusters of objects until all the objects are in the one cluster. At the outset, every object is first put into a single cluster. For each iteration, the similarities between all pairs of the clusters are computed. The two clusters with best similarity metrics are merged into one cluster. We keep doing that until all the objects are  in the same cluster. 
+
+The objects in our approach are inventor-patent instances while their similarity values are the global similarities as weight sums of all the feature similarities. For our approach, the target of the clustering algorithm is to put all the inventor-patent instances of the same inventor into the same cluster and therefore, it is not necessary to keep the hierarchical clustering iterating until only one cluster is left. The clustering process would be stopped based on a suitable criterion. The stopping criterion for the hierarchical clustering is the threshold from the logistic regression training result. 
+
+If in some iteration, the best similarity of the clusters is less than the threshold obtained from Logistic Regression, which means the patent clusters has a small probability
+from the same inventor, then the clustering method is stopped. The pseudocode of the process is also given in the diagram below
+
+![Hierarchical](/uploads/495c562cb3678bbd78a6b8ff037ae60d/Hierarchical.png)
