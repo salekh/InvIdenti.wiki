@@ -6,7 +6,7 @@ In general, each ready thread receives a time slice (called a quantum) of the CP
 
 > The diagram below shows the CPU Usage of the Singular Value Decomposition (SVD) process for a sequential approach. As we can see, out of 4 cores of the CPU, only 2 are being effectively used. In practice 68% - 76% of the total CPU remains idle during the process. This leads to underutilization of the system's resources, while the process still consumes a lot of time due to sequential processing. This can be handled effectively using a parallelized approach.
 
-![CPU Usage in Sequential Approach](/uploads/575587e7b22666ac0742e994ddbd03d6/Lei_CPU_usage.png)
+![CPU Usage in Sequential Approach](https://github.com/salekh/InvIdenti/raw/master/Documentation/graphics/Lei%20CPU%20usage.png)
 
 ## Challenges
 
@@ -25,7 +25,7 @@ public void generateTextVector(String str)
 ```
 > Each independently executing thread would try to  clear the docs variable, which created a lot of instability and unexpected behavior in the program. Bugs like these can be difficult to detect and sometimes, can only be spotted after a detailed study of their sequence diagrams.
 
-![Bug that appeared during Multithreading process](/uploads/c3125d665dd72421044aa59d353b3e26/bug_1.png)
+![Bug that appeared during Multithreading process](https://github.com/salekh/InvIdenti/raw/master/Documentation/graphics/Bug_while_multithreading.png)
 
 ## An overview of Advantages and Disadvantages of Multithreading
 

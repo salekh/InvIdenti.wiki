@@ -9,7 +9,7 @@ a core object if the -neighborhood of the object contains at least *MinPts* obj
 objects are the pillars of dense regions.
 <br>
 <br>
-![Cluster expansion in DBSCAN](/uploads/fd1ecbe550a2bcf3371a0ba059cf607d/Screen_Shot_2016-04-12_at_2.59.53_PM.png)
+![Cluster expansion in DBSCAN](https://github.com/salekh/InvIdenti/raw/master/Documentation/graphics/expansion.png)
 <br>
 <br>
 
@@ -17,4 +17,4 @@ The classical DBSCAN usually uses a distance function to measure the difference 
 objects. For InvIdenti, the similarity function is reused from the Training. The neighbors of an inventor-patent instance o are the instances which have a similarity
 larger than a specified value with o. The threshold learnt by the logistic regression is used as the specified value here. Because a similarity larger than a threshold implies the two inventor-patent instances from the same person, it’s obvious that the inventor-patent instances from the same person are neighbors of each other. In fact, DBSCAN uses transitivity to collect all the objects and assign them to the same cluster. Transitivity is described by the *density-connected* concept. Two objects are density connected if they are density reachable from a core object. The core object is used to connect objects and the core objects are defined by the number of the *minPts*. Therefore, *minPts* is used to control the transitivity of DBScan. For InvIdenti, the neighbour of a object doesn’t contain itself. So if the *minPts* is set to 1, DBSCAN considers all the inventor-patent instances which have at least one similar inventor-patent instance as the core objects. This works the same as single-linkage clustering which gives the largest transitivity. Increasing the value of the *minPts* would decrease the identity transitivity. When *minPts* is larger than a particular value, there will be no core objects and all the objects in the dataset are considered as noise. Noise instances are separately put into clusters. Here is the pseudocode of DBSCAN.
 
-![Screen_Shot_2016-04-11_at_3.54.52_PM](/uploads/57cb302c08125d221574756ceb4477e1/Screen_Shot_2016-04-11_at_3.54.52_PM.png)
+![Screen_Shot_2016-04-11_at_3.54.52_PM](https://github.com/salekh/InvIdenti/raw/master/Documentation/graphics/dbscan.png)

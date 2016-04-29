@@ -6,7 +6,7 @@ Therefore, an automatic technique for assigning feature weights must be establis
 
 ## The Features
 
-![features](/uploads/985aa21a38c1d4c96d68f196704b24ca/features.png)
+![features](https://github.com/salekh/InvIdenti/raw/master/Documentation/graphics/features.png)
 
 The features used in Invidenti are an extention of Flemming’s inventor-patent instance. In addition to 6 metadata features, 4 textual features have also been added, which are extracted using a crawler from the USPTO database, thus completing the modified inventor-patent instance, as shown in the diagram above. These features have different data types, such as the strings, number and etc. A detailed description of each of them is provided below:
 

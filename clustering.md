@@ -7,4 +7,4 @@ function or similarity function to calculate the similarity between different ob
 
 Weights are used to calculate the global similarities, and threshold from Logistic Regression is used for the assignment of the pre-defined parameter of the clustering method. The transitivity property might misclassify by considering patents from different inventors to be from the same inventor, and therefore there should be a mechanism to control the transitivity. Clustering algorithms are a good choice for this task. For my approach, the clustering methods attempt to group all inventor-patent instances from the same inventor. 
 
-![Clustering](graphics/clusters.png)
+![Clustering](https://github.com/salekh/InvIdenti/raw/master/Documentation/graphics/clusters.png)

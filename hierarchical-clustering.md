@@ -5,4 +5,4 @@ The objects in our approach are inventor-patent instances while their similarity
 If in some iteration, the best similarity of the clusters is less than the threshold obtained from Logistic Regression, which means the patent clusters has a small probability
 from the same inventor, then the clustering method is stopped. The pseudocode of the process is also given in the diagram below
 
-![Hierarchical](/uploads/495c562cb3678bbd78a6b8ff037ae60d/Hierarchical.png)
+![Hierarchical](https://github.com/salekh/InvIdenti/raw/master/Documentation/graphics/hierarchical.png)
